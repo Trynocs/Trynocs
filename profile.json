@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "login": "Trynocs",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Trynocs",
+    "subtitle": "I build software and small useful tools.",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Bremen, Germany"
+      },
+      {
+        "icon": "code",
+        "label": "Java Developer"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer"
+      },
+      {
+        "icon": "book_2",
+        "label": "Information technology assistant"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "I use arch btw."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:coffeescript",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:dotnet",
+            "label": "C# .NET"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:intellijidea",
+            "label": "IntelliJ"
+          },
+          {
+            "icon": "contextual_token",
+            "label": "Visual Studio"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "HologramPlugin",
+      "BlockAttackUtils"
+    ],
+    "overrides": {
+      "HologramPlugin": {
+        "text": "Small hologram plugin for Minecraft.",
+        "icon": "123"
+      },
+      "BlockAttackUtils": {
+        "icon": "terminal"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/725785647834464368"
+      },
+      {
+        "icon": "brand:twitch",
+        "url": "https://twitch.tv/trynocs"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://www.trynocs.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/trynocs?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
