@@ -1,0 +1,235 @@
+{
+ "key": "2f16632e",
+ "stars": 0,
+ "contributions": 649,
+ "repos": 8,
+ "followers": 3,
+ "languages": [
+  [
+   "Java",
+   26416
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "commands",
+   "url": "https://github.com/aikar/commands",
+   "text": "Java Command Dispatch Framework - (Bukkit, Spigot, Paper, Sponge, Bungee, JDA, Velocity supported, generically usable anywhere)",
+   "fork": false,
+   "stars": 628,
+   "language": "Java",
+   "topics": [
+    "bukkit",
+    "command",
+    "framework",
+    "acf",
+    "aikar-commands",
+    "bukkit-commands",
+    "bukkit-command-framework",
+    "java-command-framework",
+    "java",
+    "hacktoberfest"
+   ]
+  },
+  {
+   "name": "Pointer",
+   "url": "https://github.com/PointerIDE/Pointer",
+   "text": "A comprehensive development suite consisting of a modern code editor, community Discord bots, and a web presence - all built with React, TypeScript, Python, and Next.js.",
+   "fork": false,
+   "stars": 26,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "metis",
+   "url": "https://github.com/f1shyondrugs/metis",
+   "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
+   "fork": false,
+   "stars": 17,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "browser-automation",
+    "llm",
+    "mcp",
+    "nextjs",
+    "openai",
+    "self-hosted",
+    "typescript"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Trynocs",
+   "url": "https://github.com/Trynocs/Trynocs",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Emerald",
+   "url": "https://github.com/Trynocs/Emerald",
+   "text": "Emerald:  The formidable alternative to Obsidian. Your notes. Your files. Your rules. Built for freedom, designed for ownership.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "metis",
+   "url": "https://github.com/Trynocs/metis",
+   "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "BlockAttackUtils",
+   "url": "https://github.com/Trynocs/BlockAttackUtils",
+   "text": "BlockAttackUtils plugin for various things.",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "PointerIDE",
+   "url": "https://github.com/Trynocs/PointerIDE",
+   "text": "A comprehensive development suite consisting of a modern code editor, community Discord bots, and a web presence - all built with React, TypeScript, Python, and Next.js.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "commands",
+   "url": "https://github.com/Trynocs/commands",
+   "text": "Java Command Dispatch Framework - (Bukkit, Spigot, Paper, Sponge, Bungee, JDA, Velocity supported, generically usable anywhere)",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "HologramPlugin",
+   "url": "https://github.com/Trynocs/HologramPlugin",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "github-readme-stats",
+   "url": "https://github.com/Trynocs/github-readme-stats",
+   "text": ":zap: Dynamically generated stats for your github readmes",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
