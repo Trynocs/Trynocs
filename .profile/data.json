@@ -1,7 +1,7 @@
 {
- "key": "b6cae723",
+ "key": "aaa16703",
  "stars": 0,
- "contributions": 652,
+ "contributions": 653,
  "repos": 8,
  "followers": 3,
  "languages": [
@@ -104,15 +104,19 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 1,
   "longest": 4
  },
  "pins": [
@@ -121,7 +125,7 @@
    "url": "https://github.com/aikar/commands",
    "text": "Java Command Dispatch Framework - (Bukkit, Spigot, Paper, Sponge, Bungee, JDA, Velocity supported, generically usable anywhere)",
    "fork": false,
-   "stars": 628,
+   "stars": 629,
    "language": "Java",
    "topics": [
     "bukkit",
