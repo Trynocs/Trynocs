@@ -1,8 +1,8 @@
 {
- "key": "c102a6e2",
+ "key": "95f05a17",
  "stars": 0,
  "contributions": 653,
- "repos": 8,
+ "repos": 7,
  "followers": 3,
  "languages": [
   [
@@ -236,15 +236,6 @@
    "fork": false,
    "stars": 0,
    "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "github-readme-stats",
-   "url": "https://github.com/Trynocs/github-readme-stats",
-   "text": ":zap: Dynamically generated stats for your github readmes",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   }
  ]
