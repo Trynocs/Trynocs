@@ -112,6 +112,17 @@
         "repoUrl": "https://github.com/Trynocs/BlockAttackUtils",
         "text": "Utility plugin for the BlockAttack Minecraft server.",
         "icon": "terminal"
+      },
+      {
+        "id": "lotb",
+        "title": "Legend of the Block",
+        "url": "https://www.lotb.net/",
+        "text": "A Minecraft MMORPG in development, with custom classes, combat and progression.",
+        "icon": "img:lotb",
+        "tags": [
+          "Minecraft",
+          "In development"
+        ]
       }
     ]
   },
