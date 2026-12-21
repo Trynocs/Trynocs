@@ -93,21 +93,27 @@
   },
   "projects": {
     "source": "manual",
-    "repos": [
-      "HologramPlugin",
-      "BlockAttackUtils"
-    ],
-    "overrides": {
-      "HologramPlugin": {
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork",
+    "cards": [
+      {
+        "id": "hologramplugin",
+        "title": "HologramPlugin",
+        "url": "https://github.com/Trynocs/HologramPlugin",
+        "repoUrl": "https://github.com/Trynocs/HologramPlugin",
         "text": "Small hologram plugin for Minecraft.",
         "icon": "123"
       },
-      "BlockAttackUtils": {
+      {
+        "id": "blockattackutils",
+        "title": "BlockAttackUtils",
+        "url": "https://github.com/Trynocs/BlockAttackUtils",
+        "repoUrl": "https://github.com/Trynocs/BlockAttackUtils",
+        "text": "Utility plugin for the BlockAttack Minecraft server.",
         "icon": "terminal"
       }
-    },
-    "empty": "No description yet.",
-    "fork": "Fork"
+    ]
   },
   "stats": {
     "title": "GitHub activity",
