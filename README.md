@@ -10,6 +10,8 @@
 
 <a href="https://github.com/Trynocs/HologramPlugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hologramplugin-dark.svg"><img src="assets/project-hologramplugin-light.svg" width="49%" alt="HologramPlugin"></picture></a>&nbsp;<a href="https://github.com/Trynocs/BlockAttackUtils"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-blockattackutils-dark.svg"><img src="assets/project-blockattackutils-light.svg" width="49%" alt="BlockAttackUtils"></picture></a>
 
+<a href="https://www.lotb.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lotb-dark.svg"><img src="assets/project-lotb-light.svg" width="49%" alt="Legend of the Block"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
