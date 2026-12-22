@@ -1,5 +1,5 @@
 {
- "key": "3dd4200b",
+ "key": "ed6f50ea",
  "stars": 0,
  "contributions": 638,
  "repos": 7,
@@ -98,9 +98,13 @@
    {
     "c": 3,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
