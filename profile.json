@@ -8,21 +8,23 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
-    "about",
-    "stack",
+    "buttons",
     "projects",
+    "stack",
+    "about",
     "stats",
     "streak",
     "wave",
-    "buttons"
+    "socials"
   ],
-  "hidden": [],
+  "hidden": [
+    "streak"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Trynocs",
-    "subtitle": "I build software and small useful tools.",
-    "typing": true,
+    "subtitle": "Java developer building Minecraft plugins and small, useful tools.",
+    "typing": false,
     "avatarShape": "cookie",
     "chips": [
       {
@@ -30,18 +32,14 @@
         "label": "Bremen, Germany"
       },
       {
-        "icon": "code",
-        "label": "Java Developer"
+        "icon": "person",
+        "label": "Open to work"
       }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      {
-        "icon": "person",
-        "label": "Developer"
-      },
       {
         "icon": "book_2",
         "label": "Information technology assistant"
@@ -59,7 +57,7 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:coffeescript",
+            "icon": "brand:java",
             "label": "Java"
           },
           {
@@ -98,20 +96,36 @@
     "fork": "Fork",
     "cards": [
       {
-        "id": "hologramplugin",
-        "title": "HologramPlugin",
-        "url": "https://github.com/Trynocs/HologramPlugin",
-        "repoUrl": "https://github.com/Trynocs/HologramPlugin",
-        "text": "Small hologram plugin for Minecraft.",
-        "icon": "123"
-      },
-      {
         "id": "blockattackutils",
         "title": "BlockAttackUtils",
         "url": "https://github.com/Trynocs/BlockAttackUtils",
-        "repoUrl": "https://github.com/Trynocs/BlockAttackUtils",
-        "text": "Utility plugin for the BlockAttack Minecraft server.",
-        "icon": "terminal"
+        "text": "Paper plugin with a spawn system, craftable invisible item frames and a recipe menu.",
+        "icon": "terminal",
+        "tags": [
+          "Java",
+          "Paper"
+        ]
+      },
+      {
+        "id": "hologramplugin",
+        "title": "HologramPlugin",
+        "url": "https://github.com/Trynocs/HologramPlugin",
+        "text": "Puts colored floating text into the world with one command. Published on SpigotMC.",
+        "icon": "deployed_code",
+        "tags": [
+          "Java",
+          "Spigot"
+        ]
+      },
+      {
+        "id": "open-source",
+        "title": "Open source",
+        "url": "https://github.com/search?q=author%3ATrynocs+is%3Amerged&type=pullrequests",
+        "text": "Merged pull requests: a chat feature and a browser fix in Metis AI, small fixes in Aikar Commands.",
+        "icon": "brand:oct-git-commit",
+        "tags": [
+          "TypeScript"
+        ]
       },
       {
         "id": "lotb",
