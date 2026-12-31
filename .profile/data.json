@@ -1,17 +1,13 @@
 {
- "key": "d654aac4",
+ "key": "d94135cc",
  "stars": 0,
- "contributions": 642,
+ "contributions": 645,
  "repos": 7,
  "followers": 3,
  "languages": [
   [
-   "JavaScript",
-   358072
-  ],
-  [
    "Java",
-   26416
+   27461
   ]
  ],
  "days": [
@@ -108,15 +104,19 @@
    {
     "c": 2,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 4
  },
  "pins": [
@@ -177,7 +177,7 @@
    "text": "My GitHub profile",
    "fork": false,
    "stars": 0,
-   "language": "JavaScript",
+   "language": null,
    "topics": []
   },
   {
